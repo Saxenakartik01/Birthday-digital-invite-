@@ -1,0 +1,514 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    touch-action: manipulation;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #fce8ee;
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    color: #5c3d2e;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-vibes {
+  font-family: 'Great Vibes', cursive;
+}
+
+.font-alex {
+  font-family: 'Alex Brush', cursive;
+}
+
+.font-pinyon {
+  font-family: 'Pinyon Script', cursive;
+}
+
+/* Gold metallic frame for the 4 phone cards */
+.gold-card-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  contain: layout style paint;
+  border-radius: 0;
+  padding: 0 0 6px 0;
+  background: linear-gradient(
+    90deg,
+    #9f7131 0%,
+    #f6e2b3 18%,
+    #fff7dc 34%,
+    #b78946 50%,
+    #fff6d6 68%,
+    #d4ae6c 84%,
+    #9f7131 100%
+  );
+  box-shadow:
+    0 2px 10px rgba(212, 174, 108, 0.55),
+    0 14px 32px -6px rgba(138, 74, 88, 0.28),
+    0 4px 12px -2px rgba(112, 69, 38, 0.22),
+    inset 0 0 0 1px rgba(255, 250, 235, 0.75);
+}
+
+.gold-card-inner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0%;
+  width: 100%;
+  min-height: 0;
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1.2px rgba(162, 117, 56, 0.55);
+  background-color: #fdf0f4;
+}
+
+/* Subtle warm gold text gradient for YOU'RE INVITED */
+.text-gold-metallic {
+  background: linear-gradient(
+    180deg,
+    #a87c42 0%,
+    #7f5725 48%,
+    #a87c42 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.65));
+}
+
+/* RSVP Pill Button */
+.rsvp-pill-btn {
+  background: linear-gradient(180deg, #fde0e8 0%, #f7bfd0 55%, #f4b4c7 100%);
+  border: 1.5px solid #dc97ab;
+  box-shadow:
+    0 4px 9px rgba(168, 82, 105, 0.22),
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.85),
+    inset 0 -1px 2px rgba(196, 110, 134, 0.25);
+  transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.rsvp-pill-btn:hover {
+  transform: translateY(-1.5px);
+  background: linear-gradient(180deg, #ffe6ed 0%, #f9c7d6 55%, #f6bcd0 100%);
+  box-shadow:
+    0 6px 14px rgba(168, 82, 105, 0.3),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.95);
+}
+
+.rsvp-pill-btn:active {
+  transform: translateY(0.5px);
+}
+
+.rsvp-pill-btn-active {
+  background: linear-gradient(180deg, #f9c6d6 0%, #ec9bb3 55%, #e48ba6 100%);
+  border-color: #b8627a;
+  box-shadow:
+    0 3px 10px rgba(168, 82, 105, 0.35),
+    inset 0 1.5px 2px rgba(255, 255, 255, 0.75);
+}
+
+@keyframes candleFlicker {
+  0%, 100% {
+    opacity: 0.75;
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08) translateY(-1px);
+  }
+}
+
+.animate-candle-glow {
+  animation: candleFlicker 2.4s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.12);
+  }
+}
+
+.animate-twinkle {
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translate3d(0, -12svh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: var(--petal-opacity, 0.85);
+  }
+  25% {
+    transform: translate3d(var(--petal-sway, 32px), 24svh, 0) rotate(95deg);
+  }
+  50% {
+    transform: translate3d(calc(var(--petal-sway, 32px) * -0.8), 54svh, 0) rotate(200deg);
+  }
+  75% {
+    transform: translate3d(var(--petal-sway, 32px), 84svh, 0) rotate(290deg);
+  }
+  90% {
+    opacity: var(--petal-opacity, 0.85);
+  }
+  100% {
+    transform: translate3d(calc(var(--petal-sway, 32px) * -0.4), 115lvh, 0) rotate(380deg);
+    opacity: 0;
+  }
+}
+
+.animate-petal-fall {
+  animation: petalFall var(--petal-duration, 10s) linear var(--petal-delay, 0s) infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal-fall {
+    animation: none;
+    display: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.phone-mockup-screen .gold-card-frame {
+  min-height: 100%;
+  height: 100%;
+}
+
+.intro-ribbon-layer {
+  transition:
+    transform 650ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 550ms ease-out;
+  will-change: transform, opacity;
+}
+
+.intro-ribbon-layer.is-opening {
+  transform: translate3d(0, -14%, 0) scale(1.12);
+  opacity: 0;
+}
+
+.intro-cover-layer {
+  transition:
+    opacity 600ms ease-out 320ms,
+    transform 650ms cubic-bezier(0.22, 1, 0.36, 1) 320ms;
+  will-change: transform, opacity;
+}
+
+.intro-cover-layer.is-opening {
+  opacity: 0;
+  transform: scale(1.04);
+  pointer-events: none;
+}
+
+@keyframes flowerPetalBurst {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.35) rotate(0deg);
+    opacity: 1;
+  }
+  70% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translate3d(var(--burst-x, 24px), var(--burst-y, -28px), 0) scale(1.05) rotate(var(--burst-rot, 140deg));
+    opacity: 0;
+  }
+}
+
+.animate-flower-burst {
+  animation: flowerPetalBurst 750ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  will-change: transform, opacity;
+}
+
+@keyframes ribbonSheen {
+  0%, 100% {
+    opacity: 0.25;
+    transform: translate3d(-12%, 0, 0) scale(0.96);
+  }
+  50% {
+    opacity: 0.65;
+    transform: translate3d(12%, 0, 0) scale(1.04);
+  }
+}
+
+.animate-ribbon-sheen {
+  animation: ribbonSheen 3.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes ribbonTapFlutter {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  25% {
+    transform: scale(1.12, 0.92) rotate(-3deg);
+  }
+  50% {
+    transform: scale(0.95, 1.08) rotate(3deg);
+  }
+  75% {
+    transform: scale(1.05, 0.97) rotate(-1.5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-ribbon-flutter {
+  animation: ribbonTapFlutter 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes realFlameFlicker {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scaleX(1) scaleY(1) rotate(-1.5deg);
+    opacity: 0.92;
+  }
+  25% {
+    transform: translate3d(0.4px, -1px, 0) scaleX(0.95) scaleY(1.08) rotate(1.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translate3d(-0.4px, -0.5px, 0) scaleX(1.04) scaleY(0.96) rotate(-1deg);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translate3d(0.3px, -1.2px, 0) scaleX(0.97) scaleY(1.1) rotate(2deg);
+    opacity: 1;
+  }
+}
+
+.animate-real-flame {
+  transform-origin: center bottom;
+  animation: realFlameFlicker 1.3s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes realFlameHigh {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1, 1);
+  }
+  20% {
+    transform: translate3d(0, -3px, 0) scale(1.32, 1.85) rotate(-2deg);
+  }
+  45% {
+    transform: translate3d(0, -4px, 0) scale(1.26, 1.95) rotate(2deg);
+  }
+  75% {
+    transform: translate3d(0, -2.5px, 0) scale(1.22, 1.65) rotate(-1.5deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1, 1);
+  }
+}
+
+.animate-real-flame-high {
+  transform-origin: center bottom;
+  animation: realFlameHigh 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+@keyframes butterflyWingLeft {
+  0% {
+    transform: perspective(260px) rotateY(4deg);
+  }
+  100% {
+    transform: perspective(260px) rotateY(var(--wing-angle, 56deg));
+  }
+}
+
+@keyframes butterflyWingRight {
+  0% {
+    transform: perspective(260px) rotateY(-4deg);
+  }
+  100% {
+    transform: perspective(260px) rotateY(calc(var(--wing-angle, 56deg) * -1));
+  }
+}
+
+.butterfly-wing-left {
+  clip-path: inset(0 49.5% 0 0);
+  transform-origin: 50% 50%;
+  animation: butterflyWingLeft var(--flap-speed, 210ms) ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.butterfly-wing-right {
+  clip-path: inset(0 0 0 49.5%);
+  transform-origin: 50% 50%;
+  animation: butterflyWingRight var(--flap-speed, 210ms) ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .butterfly-wing-left,
+  .butterfly-wing-right {
+    animation: none;
+  }
+}
+
+@keyframes crownShine {
+  0%, 100% {
+    transform: translate3d(-120%, -10%, 0) rotate(22deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(130%, 10%, 0) rotate(22deg);
+    opacity: 0;
+  }
+}
+
+.animate-crown-shine {
+  animation: crownShine 4.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@keyframes heroBalloonRise {
+  0% {
+    transform: translate3d(0, 105svh, 0) rotate(-2deg);
+    opacity: 0;
+  }
+  6% {
+    opacity: 0.96;
+  }
+  33% {
+    transform: translate3d(var(--balloon-sway, 14px), 52svh, 0) rotate(2deg);
+  }
+  66% {
+    transform: translate3d(calc(var(--balloon-sway, 14px) * -0.7), -2svh, 0) rotate(-2deg);
+  }
+  92% {
+    opacity: 0.96;
+  }
+  100% {
+    transform: translate3d(calc(var(--balloon-sway, 14px) * 0.4), -55svh, 0) rotate(1deg);
+    opacity: 0;
+  }
+}
+
+.animate-hero-balloon {
+  animation: heroBalloonRise var(--balloon-duration, 6.6s) linear var(--balloon-delay, 0s) 1 forwards;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-balloon {
+    animation: none;
+    display: none;
+  }
+}
+
+@keyframes carriageDrive {
+  0% {
+    transform: translate3d(102%, 0, 0);
+  }
+  12.5% {
+    transform: translate3d(84.5%, -1.5px, 0);
+  }
+  25% {
+    transform: translate3d(67%, 0, 0);
+  }
+  37.5% {
+    transform: translate3d(49.5%, -1.5px, 0);
+  }
+  50% {
+    transform: translate3d(32%, 0, 0);
+  }
+  62.5% {
+    transform: translate3d(14.5%, -1.5px, 0);
+  }
+  75% {
+    transform: translate3d(-3%, 0, 0);
+  }
+  87.5% {
+    transform: translate3d(-20.5%, -1.5px, 0);
+  }
+  100% {
+    transform: translate3d(-38%, 0, 0);
+  }
+}
+
+.animate-carriage-drive {
+  animation: carriageDrive 9.5s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-carriage-drive {
+    animation: none;
+    transform: translate3d(33%, 0, 0);
+  }
+}
+
+@keyframes wheelSpinCCW {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+.animate-wheel-spin {
+  animation: wheelSpinCCW 1.4s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wheel-spin {
+    animation: none;
+  }
+}
+
+@keyframes crownShake {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg) scale(1);
+  }
+  20% {
+    transform: translate3d(-2px, -2px, 0) rotate(-4deg) scale(1.04);
+  }
+  40% {
+    transform: translate3d(2px, -1px, 0) rotate(4deg) scale(1.04);
+  }
+  60% {
+    transform: translate3d(-1.5px, 0, 0) rotate(-2.5deg) scale(1.02);
+  }
+  80% {
+    transform: translate3d(1.5px, 0, 0) rotate(2deg) scale(1.01);
+  }
+}
+
+.animate-crown-shake {
+  animation: crownShake 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}

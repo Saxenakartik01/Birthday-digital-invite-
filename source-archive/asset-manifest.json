@@ -1,0 +1,177 @@
+{
+  "src_assets": [
+    {
+      "path": "src/assets/balloon-pink.png",
+      "archive_path": "source-archive/originals/src-assets/balloon-pink.png",
+      "sha256": "6cb53535fa8d072268ef85c33cc645f9a232c8fc815a462cae4ee127e8f8be01",
+      "bytes": 128950,
+      "dimensions": "260x605",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/balloon-purple.png",
+      "archive_path": "source-archive/originals/src-assets/balloon-purple.png",
+      "sha256": "3456dd35fabf217fd3457dc5371af5538a59882f382f156d3bddee72b4275afb",
+      "bytes": 155515,
+      "dimensions": "260x624",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/card1-intro.jpg",
+      "archive_path": "source-archive/originals/src-assets/card1-intro.jpg",
+      "sha256": "18cf147a189753ad68c314a4fad6723fcc60fc6550bcf5b296cde9c4434cee37",
+      "bytes": 245776,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "path": "src/assets/card2-hero.jpg",
+      "archive_path": "source-archive/originals/src-assets/card2-hero.jpg",
+      "sha256": "5748a19db6e45825dabfa524f27e4e352d1bfb221bffd7d9d804b464a4835d63",
+      "bytes": 314969,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "path": "src/assets/card3-celebration.jpg",
+      "archive_path": "source-archive/originals/src-assets/card3-celebration.jpg",
+      "sha256": "85b2cb002c9a2b9adf86121f3d7093dc1e8926d60566353c1966d60998fc4849",
+      "bytes": 196509,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "path": "src/assets/card4-rsvp.jpg",
+      "archive_path": "source-archive/originals/src-assets/card4-rsvp.jpg",
+      "sha256": "2c7df7bd926160ce4843547d326205e644e0884d50c93b791739d7c849a3abdf",
+      "bytes": 270207,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "path": "src/assets/carriage-wheel.png",
+      "archive_path": "source-archive/originals/src-assets/carriage-wheel.png",
+      "sha256": "d3362246b3400953a69738a760d9a12fbc434afabb26e3c6f02e45d994a519aa",
+      "bytes": 50905,
+      "dimensions": "160x160",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/celebration-cake.png",
+      "archive_path": "source-archive/originals/src-assets/celebration-cake.png",
+      "sha256": "90732b03bd1fe46080d932f55ffa3173cd581fa5aa17e4c665df7c56b0838472",
+      "bytes": 1752792,
+      "dimensions": "1122x1402",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/celebration-crown.png",
+      "archive_path": "source-archive/originals/src-assets/celebration-crown.png",
+      "sha256": "c5a24e96833151d687548d8206ce2282ea83abbdd9571fba4e56616480206d36",
+      "bytes": 1257124,
+      "dimensions": "2000x666",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/intro-ribbon.png",
+      "archive_path": "source-archive/originals/src-assets/intro-ribbon.png",
+      "sha256": "a6b4b391f6b57e07d0a1ffebbe6ffe0bb854c407be294e589c304aae1cc00000",
+      "bytes": 634542,
+      "dimensions": "720x732",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/outer-bg.jpg",
+      "archive_path": "source-archive/originals/src-assets/outer-bg.jpg",
+      "sha256": "8b96edec2a2955891fe477d7bab21fac90db55975d7480b0fe6c1972dd2737a2",
+      "bytes": 285740,
+      "dimensions": "1536x1024",
+      "format": "JPEG",
+      "mode": "RGB"
+    },
+    {
+      "path": "src/assets/pink-butterfly.png",
+      "archive_path": "source-archive/originals/src-assets/pink-butterfly.png",
+      "sha256": "4f0196065a4b858b5e390f1ffed920857a7cf67b2db46ceff51286650842a339",
+      "bytes": 120061,
+      "dimensions": "280x228",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/rose-petal.png",
+      "archive_path": "source-archive/originals/src-assets/rose-petal.png",
+      "sha256": "66b5d6ff9de47e27db1eb8f5aed0e3dd890688a6be281446c0ef4a4710017a6f",
+      "bytes": 86612,
+      "dimensions": "384x206",
+      "format": "PNG",
+      "mode": "RGBA"
+    },
+    {
+      "path": "src/assets/royal-carriage.png",
+      "archive_path": "source-archive/originals/src-assets/royal-carriage.png",
+      "sha256": "c0907c8610758bdf09855490bcd70961d9c9f5feced6807b3cddc2046dad4079",
+      "bytes": 197032,
+      "dimensions": "340x343",
+      "format": "PNG",
+      "mode": "RGBA"
+    }
+  ],
+  "public_images_unused": [
+    {
+      "path": "public/images/card1-intro.jpg",
+      "archive_path": "source-archive/originals/public-images/card1-intro.jpg",
+      "sha256": "77531b37a232209b842e1d69efff085d728b4d8ce0d212fc94c3ff076b5f9f00",
+      "bytes": 279625,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "status": "unused_in_src_and_html"
+    },
+    {
+      "path": "public/images/card2-hero.jpg",
+      "archive_path": "source-archive/originals/public-images/card2-hero.jpg",
+      "sha256": "5748a19db6e45825dabfa524f27e4e352d1bfb221bffd7d9d804b464a4835d63",
+      "bytes": 314969,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "status": "unused_in_src_and_html"
+    },
+    {
+      "path": "public/images/card3-celebration.jpg",
+      "archive_path": "source-archive/originals/public-images/card3-celebration.jpg",
+      "sha256": "1c9ae560cf32a0a746f99d6c8071a4f5617781d9cf9f57ec3a6a05737238a3d4",
+      "bytes": 253676,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "status": "unused_in_src_and_html"
+    },
+    {
+      "path": "public/images/card4-rsvp.jpg",
+      "archive_path": "source-archive/originals/public-images/card4-rsvp.jpg",
+      "sha256": "2c7df7bd926160ce4843547d326205e644e0884d50c93b791739d7c849a3abdf",
+      "bytes": 270207,
+      "dimensions": "941x1672",
+      "format": "JPEG",
+      "status": "unused_in_src_and_html"
+    },
+    {
+      "path": "public/images/outer-bg.jpg",
+      "archive_path": "source-archive/originals/public-images/outer-bg.jpg",
+      "sha256": "8b96edec2a2955891fe477d7bab21fac90db55975d7480b0fe6c1972dd2737a2",
+      "bytes": 285740,
+      "dimensions": "1536x1024",
+      "format": "JPEG",
+      "status": "unused_in_src_and_html"
+    }
+  ]
+}
